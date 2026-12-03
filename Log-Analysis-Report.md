@@ -1,9 +1,9 @@
 # Apache Web Server Log Analysis Report
 
-**Analyst:** Md. Tarikul Islam (`tarikul-cyber30`)  
-**Student ID:** `2404030`  
+**Analyst:** Faria Yasmin Jui
+**Student ID:** `2404036`  
 **Course:** Threat Modelling and Security Monitoring Sessional (`SEC 204`)  
-**Environment:** Kali Linux (`kali_lx` — `192.168.56.20`)  
+**Environment:** Parrot 
 **Log File:** `access.log` (`2.3 MB`, `10,000` requests)
 
 ---
@@ -47,7 +47,7 @@ awk '{print $1}' access.log | sort | uniq -c | sort -rn | head -10
 
 ---
 
-## 2. HTTP Status Code Analysis
+## HTTP Status Code Analysis
 
 ### Status Code Distribution
 | Status Code | Meaning | Count |
